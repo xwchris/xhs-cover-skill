@@ -114,3 +114,7 @@ Gemini AI → 生成封面图片
 ## License
 
 MIT
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/xwchris/xhs-cover-skill.svg)](https://skill-history.com/xwchris/xhs-cover-skill)
